@@ -1,0 +1,66 @@
+variable :: a variable is a container for storing data values in a programme
+ex::- fav sport "cricket"
+here fav sport is a variable containg cricket.
+
+
+data types :: data types classify by a value can hold pythin autometically assigns a data type based on given value
+ 
+int: int is a data type it store number or whole numbers or values
+ex:- 14,52,55,....
+
+
+float:: float is a data type it stores decimals values
+ex:- 14.2,55.9,69.58.......
+
+
+boolean:: boolean states that given statement is correct or wrong
+ex:- yes or no
+
+
+complex:: complex is a data types it stored real and imaginary values
+ex::-5+6j,8-3j...
+
+
+string: string is a data type stores group of characters enclosed in single quotes or double quotes
+ex::- hello world, computer.....
+
+
+conditional statements 
+ used to control the flow of programme and make decisions
+
+IF statement
+the if statement is simplest form , it executes the code only is a specifed condition is true
+ex::
+ checking a grade
+score = 92
+if score >85:
+ print ( "you earned A grade")
+
+
+
+IF-ELSE statements 
+the states have alternates path if condition is false  it is a classified this or that decision statement
+ex::-
+id card = "present"
+if id card = present
+print ("allow student")
+else:
+      print ("bunk")
+
+
+IF-ELIS-ELSE statements
+it uses when you have more than two possibilites
+ex::-
+marks = int(input("enter  marks:")
+if marks >90:
+	print ("grade A")
+elif marks > 80:
+	print("grade b")
+elif marks > 50:
+	print("grade c")
+else:
+	print ("fail")
+
+
+
+ 
